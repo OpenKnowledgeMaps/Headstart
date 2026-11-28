@@ -6,6 +6,12 @@
   "directories": {
     "doc": "doc"
   },
+  "//": "peculiar is pinned to 1.14.0 to keep compatibility with Node 18.20.1",
+  "overrides": {
+   "selfsigned": {
+     "@peculiar/x509": "1.14.0"
+    }
+  },
   "scripts": {
     "test": "TZ='Europe/Vienna' vitest",
     "dev": "webpack --progress --watch --mode=development",
