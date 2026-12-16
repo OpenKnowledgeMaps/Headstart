@@ -31,6 +31,7 @@ class Snapshot
         $chrome_executable_path = $ini_array["snapshot"]["chrome_executable_path"];
 
         $url = "{$host}{$snap_php}?{$url_postfix}";
+        error_log("Snapshot URL: {$url}");
         $this->cmd = "{$node_path} {$getsvg} \"{$url}\" {$storage}{$post_data['file']}.png {$nodemodules} {$chrome_executable_path}";
     }
 

@@ -30,6 +30,7 @@ ENV NODE_PATH=$NVM_DIR/versions/node/v$NODE_VERSION/lib/node_modules
 ENV PATH=$NVM_DIR/versions/node/v$NODE_VERSION/bin:$PATH
 ENV NPM_PATH=$NVM_DIR/versions/node/v$NODE_VERSION/bin/npm
 RUN $NPM_PATH install -g puppeteer@^2.0.0 --unsafe-perm=true --allow-root
+# Maybe we need to install Chrome
 
 RUN sed -i 's#AllowOverride [Nn]one#AllowOverride All#' /etc/apache2/apache2.conf
 COPY local_dev.ini /usr/local/etc/php/conf.d/local_dev.ini

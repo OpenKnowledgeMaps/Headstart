@@ -8,6 +8,8 @@ source ./checks/ht-access.sh
 
 npm run prod -- --mode=development
 docker compose --env-file ./local_dev/dev.env stop
+# The below command will actually tear everything down.
+# docker compose --env-file ./local_dev/dev.env down -v
 docker compose --env-file ./local_dev/dev.env up -d --build
 
 # Populate the shared renv cache for all containers that use R.
