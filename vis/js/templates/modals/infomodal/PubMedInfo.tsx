@@ -15,7 +15,7 @@ const PubMedInfo = ({ params, isStreamgraph }) => {
       serviceName="PubMed"
       serviceDesc={
         <>
-          PubMed comprises more than 38 million citations for biomedical
+          PubMed comprises more than 40 million citations for biomedical
           literature from MEDLINE, life science journals, and online books. For
           more information please{" "}
           <a href="http://www.ncbi.nlm.nih.gov/pubmed" target="_blank ">
