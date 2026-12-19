@@ -6,6 +6,12 @@
   "directories": {
     "doc": "doc"
   },
+  "//": "peculiar is pinned to 1.14.0 to keep compatibility with Node 18.20.1",
+  "overrides": {
+   "selfsigned": {
+     "@peculiar/x509": "1.14.0"
+    }
+  },
   "scripts": {
     "test": "TZ='Europe/Vienna' vitest",
     "dev": "webpack --progress --watch --mode=development",
@@ -103,6 +109,7 @@
     "prettier": "^3.5.3",
     "process": "^0.11.10",
     "redux-mock-store": "^1.5.5",
+    "rollup": "^4.67.5",
     "sass": "^1.89.0",
     "sass-loader": "^16.0.5",
     "style-loader": "^4.0.0",

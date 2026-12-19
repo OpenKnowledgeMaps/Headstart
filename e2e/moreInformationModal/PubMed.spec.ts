@@ -54,7 +54,7 @@ test.describe("More information modal window in PubMed", () => {
       );
       await expect(page.locator("#info-body")).toContainText("Data source");
       await expect(page.locator("#info-body")).toContainText(
-        "The data is taken from PubMed. PubMed comprises more than 38 million citations for biomedical literature from MEDLINE, life science journals, and online books. For more information please visit the PubMed website.Citations are available for resources with a DOI and based on citation data provided by Crossref. Results may be impacted by accuracy and completeness of this data.",
+        "The data is taken from PubMed. PubMed comprises more than 40 million citations for biomedical literature from MEDLINE, life science journals, and online books. For more information please visit the PubMed website.Citations are available for resources with a DOI and based on citation data provided by Crossref. Results may be impacted by accuracy and completeness of this data.",
       );
       await expect(page.locator("#info-body")).toContainText(
         "Open source software",
@@ -100,7 +100,7 @@ test.describe("More information modal window in PubMed", () => {
       );
       await expect(page.locator("#info-body")).toContainText("Data source");
       await expect(page.locator("#info-body")).toContainText(
-        "The data is taken from PubMed. PubMed comprises more than 38 million citations for biomedical literature from MEDLINE, life science journals, and online books. For more information please visit the PubMed website.Citations are available for resources with a DOI and based on citation data provided by Crossref. Results may be impacted by accuracy and completeness of this data.",
+        "The data is taken from PubMed. PubMed comprises more than 40 million citations for biomedical literature from MEDLINE, life science journals, and online books. For more information please visit the PubMed website.Citations are available for resources with a DOI and based on citation data provided by Crossref. Results may be impacted by accuracy and completeness of this data.",
       );
       await expect(page.locator("#info-body")).toContainText(
         "Open source software",
@@ -142,7 +142,7 @@ test.describe("More information modal window in PubMed", () => {
         "Please read our FAQs to find out more about knowledge maps.",
       );
       await expect(page.locator("#info-body")).toContainText(
-        "The data is taken from PubMed. PubMed comprises more than 38 million citations for biomedical literature from MEDLINE, life science journals, and online books. For more information please visit the PubMed website.Citations are available for resources with a DOI and based on citation data provided by Crossref. Results may be impacted by accuracy and completeness of this data.",
+        "The data is taken from PubMed. PubMed comprises more than 40 million citations for biomedical literature from MEDLINE, life science journals, and online books. For more information please visit the PubMed website.Citations are available for resources with a DOI and based on citation data provided by Crossref. Results may be impacted by accuracy and completeness of this data.",
       );
       await expect(page.locator("#info-body")).toContainText(
         "The visualization is created with the award winning open source software Head Start provided by Open Knowledge Maps. Open Knowledge Maps is a non-profit organisation run by a group of dedicated team members and volunteers. In order to improve our free and open service, we need your support. Please send us your feedback to info@openknowledgemaps.org.",
@@ -191,7 +191,7 @@ test.describe("More information modal window in PubMed", () => {
       await expect(page.locator("#info-title")).toContainText("What's this?");
       await expect(page.locator("#info-body")).toContainText("Data source");
       await expect(page.locator("#info-body")).toContainText(
-        "The data is taken from PubMed. PubMed comprises more than 38 million citations for biomedical literature from MEDLINE, life science journals, and online books. For more information please visit the PubMed website.Citations are available for resources with a DOI and based on citation data provided by Crossref. Results may be impacted by accuracy and completeness of this data.",
+        "The data is taken from PubMed. PubMed comprises more than 40 million citations for biomedical literature from MEDLINE, life science journals, and online books. For more information please visit the PubMed website.Citations are available for resources with a DOI and based on citation data provided by Crossref. Results may be impacted by accuracy and completeness of this data.",
       );
       await expect(page.locator("#info-body")).toContainText(
         "Open source software",
