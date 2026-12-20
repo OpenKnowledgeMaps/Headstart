@@ -27,8 +27,8 @@ const BaseInfo = ({ params }) => {
       serviceName="BASE"
       serviceDesc={
         <>
-          BASE provides access to over 400 million resources from more than
-          10,000 content sources in all disciplines. For more information please{" "}
+          BASE provides access to over 500 million resources from more than
+          12,000 content sources in all disciplines. For more information please{" "}
           <a href="http://base-search.net" target="_blank" rel="noreferrer">
             visit the BASE website
           </a>
