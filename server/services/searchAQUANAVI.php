@@ -1,6 +1,9 @@
 <?php
 header('Content-type: application/json');
 
+require_once __DIR__ . '/verifySearchChallenge.php';
+verifySearchChallenge('aquanavi');
+
 require_once dirname(__FILE__) . '/../classes/headstart/library/CommUtils.php';
 require_once dirname(__FILE__) . '/search.php';
 

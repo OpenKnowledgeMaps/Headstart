@@ -2,6 +2,9 @@
 
 header('Content-type: application/json');
 
+require_once __DIR__ . '/verifySearchChallenge.php';
+verifySearchChallenge('openaire');
+
 require_once dirname(__FILE__) . '/../classes/headstart/library/CommUtils.php';
 require 'search.php';
 

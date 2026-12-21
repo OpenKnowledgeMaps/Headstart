@@ -37,6 +37,7 @@ local_dev/paper_preview
 .docker.test.env
 
 # php files
+/vendor/
 /server/classes/headstart/vendor
 /server/classes/headstart/var/*
 **.phpunit.cache
@@ -74,6 +75,7 @@ local_dev/config_local_searchflow.ini
 local_dev/tools/**/*.csv
 local_dev/tools/**/*.json
 local_dev/tools/**/*.log
+local_dev/snapshots/
 
 # Playwright
 /test-results/
@@ -91,3 +93,6 @@ local_dev/tools/dedup_review/*
 
 # mac os
 .DS_Store
+
+#WSL
+*Zone.Identifier
