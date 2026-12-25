@@ -21,6 +21,8 @@ export default defineConfig({
   reporter: "html",
   // Explicitly specify the test files to run
   testMatch: /.*\.spec\.ts/,
+   // Exclude tests requiring a non-exempt IP address.
+  testIgnore: "**/security/proofOfWork.spec.ts",
   // Output directory for test artifacts (screenshots/traces/videos)
   outputDir: "test-results/",
   // Global browser context settings for all tests
